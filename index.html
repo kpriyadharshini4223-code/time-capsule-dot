@@ -1,0 +1,62 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Time Capsule - Future Memories</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">⏳</div>
+        <h1>TIME CAPSULE</h1>
+        <p>Write Today. Discover Tomorrow.</p>
+    </header>
+
+    <main class="container">
+
+        <section class="card">
+            <h2>💌 Create Your Time Capsule</h2>
+
+            <label for="name">Your Name</label>
+            <input type="text" id="name" placeholder="Enter your name">
+
+            <label for="letter">Your Future Message</label>
+            <textarea id="letter" placeholder="Dear Future Me..."></textarea>
+
+            <label for="date">Unlock Date</label>
+            <input type="date" id="date">
+
+            <button id="createBtn">🔒 Seal My Time Capsule</button>
+        </section>
+
+        <section class="capsule hidden" id="result">
+
+            <div class="lock" id="lock">🔒</div>
+
+            <h2 id="status">Your Capsule is Sealed!</h2>
+
+            <p id="info"></p>
+
+            <div id="countdown"></div>
+
+            <div id="message" class="hidden"></div>
+
+            <button id="deleteBtn" class="delete-btn">
+                Delete Capsule
+            </button>
+
+        </section>
+
+    </main>
+
+    <footer>
+        Made with ❤️ for Your Future Self
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

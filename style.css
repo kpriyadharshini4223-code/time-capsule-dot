@@ -1,0 +1,168 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #080b18;
+    color: white;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    width: 400px;
+    height: 400px;
+    background: #7138e8;
+    filter: blur(160px);
+    opacity: 0.3;
+    top: -100px;
+    left: -100px;
+    z-index: -1;
+}
+
+header {
+    text-align: center;
+    padding: 40px 15px;
+}
+
+.logo {
+    font-size: 45px;
+}
+
+header h1 {
+    font-size: 38px;
+    background: linear-gradient(90deg, #a78bfa, #67e8f9);
+    -webkit-background-clip: text;
+    color: transparent;
+    margin: 10px 0;
+}
+
+header p {
+    color: #a5a9c5;
+}
+
+.container {
+    width: 90%;
+    max-width: 600px;
+    margin: 20px auto 50px;
+}
+
+.card, .capsule {
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(255,255,255,0.12);
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 15px 50px #0005;
+    backdrop-filter: blur(15px);
+    margin-bottom: 25px;
+}
+
+h2 {
+    color: #c4b5fd;
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    margin: 18px 0 8px;
+    color: #ddd;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #343957;
+    border-radius: 10px;
+    outline: none;
+    background: #11162a;
+    color: white;
+    font-size: 15px;
+}
+
+textarea {
+    height: 140px;
+    resize: vertical;
+}
+
+input:focus, textarea:focus {
+    border-color: #a78bfa;
+}
+
+button {
+    width: 100%;
+    padding: 15px;
+    margin-top: 20px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(90deg, #7c3aed, #2563eb);
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px #6d28d966;
+}
+
+.capsule {
+    text-align: center;
+}
+
+.lock {
+    font-size: 55px;
+    margin-bottom: 15px;
+}
+
+#countdown {
+    font-size: 22px;
+    color: #67e8f9;
+    margin: 20px 0;
+    font-weight: bold;
+}
+
+#message {
+    white-space: pre-wrap;
+    text-align: left;
+    line-height: 1.8;
+    padding: 20px;
+    background: #11162a;
+    border-radius: 12px;
+    color: #ddd6fe;
+}
+
+.hidden {
+    display: none;
+}
+
+.delete-btn {
+    background: #dc2626;
+}
+
+footer {
+    text-align: center;
+    color: #777d9b;
+    padding: 25px;
+}
+
+@media (max-width: 500px) {
+    header h1 {
+        font-size: 29px;
+    }
+
+    .card, .capsule {
+        padding: 22px;
+    }
+
+    #countdown {
+        font-size: 18px;
+    }
+}
